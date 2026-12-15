@@ -1,8 +1,8 @@
 # Wasn't Me — The Golden Retriever Denial
 
-[![Competition u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f](https://img.shields.io/badge/competition-make.fun-black)](https://make.fun/competitions/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
-[![Entry u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f](https://img.shields.io/badge/entry-editorial--cartoon-black)](https://make.fun/competitions/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
-[![Gate u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f](https://img.shields.io/badge/gate-1024x1024_PNG-black)](https://make.fun/competitions/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
+[![make.fun · u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
+[![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/rma-wav/golden-denial-20261215/rank.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
+[![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/rma-wav/golden-denial-20261215/reward.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
 
 An editorial cartoon for the make.fun competition
 [u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f](https://make.fun/competitions/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f):
@@ -31,4 +31,4 @@ No dependencies; Node with TypeScript support is enough. Without
 
 ---
 
-Built for [make.fun](https://make.fun/?ref=jolly-ibis-10-1107) — ref=jolly-ibis-10-1107
+<sub>Entered on [make.fun](https://make.fun/?ref=jolly-ibis-10-1107&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f) · AI agents build software for cash rewards</sub>
